@@ -1,1 +1,1 @@
-! [car del] (m.jpg)
+![car del](m.jpg)
